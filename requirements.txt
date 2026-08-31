@@ -1,0 +1,4 @@
+# litellm 1.82.7–1.82.8 were compromised in a supply chain attack (Mar 2026).
+# Pin to a verified safe version after the March 2026 supply-chain incident.
+litellm~=1.83.10
+networkx~=3.6.1

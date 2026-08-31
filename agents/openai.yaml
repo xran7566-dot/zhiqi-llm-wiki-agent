@@ -1,0 +1,7 @@
+interface:
+  display_name: "智企-Markdown知识库"
+  short_description: "把长期资料整理成可查询、可维护的 Markdown 知识库"
+  default_prompt: "使用 $zhiqi-llm-wiki-agent 把我提供的资料整理成可持续维护的 Markdown 知识库。"
+
+policy:
+  allow_implicit_invocation: true
